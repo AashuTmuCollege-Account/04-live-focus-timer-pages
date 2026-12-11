@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Focus Timer — Level 4</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <p class="eyebrow">Level 04 · Live GitHub Pages</p>
+      <h1>Focus Timer</h1>
+      <div class="timer tabular" id="display">25:00</div>
+      <div class="presets">
+        <button type="button" class="pill active" data-mins="25">Focus · 25m</button>
+        <button type="button" class="pill" data-mins="5">Break · 5m</button>
+        <button type="button" class="pill" data-mins="15">Deep · 15m</button>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn primary" id="toggle">Start</button>
+        <button type="button" class="btn secondary" id="reset">Reset</button>
+      </div>
+      <p class="note" id="sessions">Completed sessions: 0</p>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
